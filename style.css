@@ -1,0 +1,30 @@
+/* pour téléphone */
+html, body{
+    margin: 0;
+    padding: 0;
+
+}
+#Titre1 {
+    color: red;
+}
+
+body {
+    background-color: #E8D9BD;
+}
+
+.header {
+    position: sticky;
+    top: 0;
+    background-color: #43877D;
+    border: 2px solid;
+    display: flex;
+    align-items: center;
+    height: 10vh;
+    border: 2px solid yellow;
+}
+.header-img{
+    border: 2px solid red;
+    height: 95%;
+    max-width: 100%;
+    width: auto;
+}
