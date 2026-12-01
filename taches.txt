@@ -3,10 +3,21 @@ logo ou nom en haut à gauche retour accueil
 style: agence de voyage ? palette de couleurs : bleu vert sable
 page continent -> page pays -> page listing grandes villes 
 page séjour/road trip/exploration continent/pays 
+amerique
+US --> dakota du sud (mont rushmore) (12h50)
+uruguay (16h20)
+canada --> chute du niagara/quebec (7h50)
+europe
+macédoine du nord (2h45)
+norvège (2h20)
+italie --> sicile (2h)
+asie
+hong kong (12h05)
+singapour (12h40)
+corée du sud --> seoul (12h10)
 mobile : 0-767px 
 tablette : 768-1023
 ordi: le reste ([1024; +infini[)
-trouver un nom
 24H voyage
 palette de couleurs:
     #245B63 bleu pétrole 20% (header, footer titres principaux + textes sombres)

@@ -2,14 +2,16 @@
 html, body{
     margin: 0;
     padding: 0;
-
-}
-#Titre1 {
-    color: red;
 }
 
 body {
     background-color: #E8D9BD;
+}
+
+.container{
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
 }
 
 .header {
@@ -20,11 +22,72 @@ body {
     display: flex;
     align-items: center;
     height: 10vh;
-    border: 2px solid yellow;
+    border: 0px;
 }
+
 .header-img{
-    border: 2px solid red;
     height: 95%;
     max-width: 100%;
     width: auto;
+}
+
+.img-lien{
+    display: flex;
+}
+
+.liens-ordi{
+    display: none;
+}
+
+header h1{
+    color: #f5d6a4;
+    text-align: center;
+    padding-left: 20px;
+}
+
+
+@media (min-width: 768px){
+    .container{
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
+
+    .img-lien{
+        display: none;
+    }
+}
+
+@media (min-width: 1024px){
+    .container{
+        max-width: 1200px;
+        margin: 0 auto;
+    }
+
+    .header-img{
+        margin-left: 0.5rem;
+    }
+
+    .header-ordi{
+        display: flex;
+        flex: 1;
+        justify-content: space-evenly;
+    }
+
+    header h1{
+        font-size: 3rem;
+        margin: auto;
+    }
+
+    .liens-ordi{
+        display: flex;
+        justify-content: space-evenly;
+        align-items: end;
+        font-size: 1.75rem;
+        flex: 1;
+    }
+
+    .liens-ordi a{
+        text-decoration: none;
+        color: #f5d6a4;
+    }
 }
