@@ -5,7 +5,7 @@ page continent -> page pays -> page listing grandes villes
 page séjour/road trip/exploration continent/pays 
 amerique
 US --> dakota du sud (mont rushmore) (12h50)
-uruguay (16h20)
+pérou (12h45)
 canada --> chute du niagara/quebec (7h50)
 europe
 macédoine du nord (2h45)
