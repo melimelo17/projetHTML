@@ -12,17 +12,21 @@ body {
     display: flex;
     flex-direction: column;
     gap: 16px;
+    padding-top: 11vh;
+    padding-bottom: 8vh;
 }
 
 .header {
-    position: sticky;
+    position: fixed;
     top: 0;
     background-color: #43877D;
     border: 2px solid;
     display: flex;
     align-items: center;
+    width: 100%;
     height: 10vh;
     border: 0px;
+    z-index: 1000;
 }
 
 .header-img{
@@ -45,6 +49,202 @@ header h1{
     padding-left: 20px;
 }
 
+.us {
+    position: relative;
+    background-color: #ebbc71;
+    width: 95vw;
+    height: auto;
+    padding-top: 10px;
+    top: 1vh;
+    left: 2vw;
+    border-radius: 50px;
+    align-items: center;
+    justify-items: center;
+}
+
+#titre_us {
+    text-align: center;
+    color: #245B63;
+}
+
+.carte_us {
+    position: relative;
+    width: 80%;
+    background-color: rgb(255, 246, 246);
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+    margin-bottom: 25px;
+    gap: 30px;
+    padding: 10px;
+    border-radius: 15%;
+}
+
+.image_us {
+    position: relative;
+    width: 100%;
+    align-items: center;
+    border-radius: 15%;
+}
+
+.texte_us {
+    position: relative;
+    text-align: center;
+    padding: 10px 20px;
+}
+
+.as {
+    position: relative;
+    background-color: #ebbc71;
+    width: 95vw;
+    height: auto;
+    padding-top: 10px;
+    top: 1vh;
+    left: 2vw;
+    border-radius: 50px;
+    align-items: center;
+    justify-items: center;
+}
+
+#titre_as {
+    text-align: center;
+    color: #245B63;
+}
+
+.carte_as{
+    position: relative;
+    width: 80%;
+    background-color: rgb(255, 246, 246);
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+    margin-bottom: 25px;
+    gap: 30px;
+    padding: 10px;
+    border-radius: 15%;
+}
+
+.image_as {
+    position: relative;
+    width: 100%;
+    align-items: center;
+    border-radius: 15%;
+}
+
+.texte_as {
+    position: relative;
+    text-align: center;
+    padding: 10px 20px;
+}
+
+.eu {
+    position: relative;
+    background-color: #ebbc71;
+    width: 95vw;
+    height: auto;
+    padding-top: 10px;
+    top: 1vh;
+    left: 2vw;
+    border-radius: 50px;
+    align-items: center;
+    justify-items: center;
+}
+
+#titre_eu {
+    text-align: center;
+    color: #245B63;
+}
+
+.carte_eu{
+    position: relative;
+    width: 80%;
+    background-color: rgb(255, 246, 246);
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+    margin-bottom: 25px;
+    gap: 30px;
+    padding: 10px;
+    border-radius: 15%;
+}
+
+.image_eu {
+    position: relative;
+    width: 100%;
+    align-items: center;
+    border-radius: 15%;
+}
+
+.texte_eu {
+    position: relative;
+    text-align: center;
+    padding: 10px 20px;
+    font: comic;
+}
+
+
+form{
+    
+    background-color: #245B63;
+    gap: 15px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 3%;
+    padding: 5%;
+    border-radius: 50px;
+}
+
+form h2{
+    color: #ebbc71;
+}
+
+.coordonnees{
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.demande-devis{
+    display: flex;
+    flex-direction: column;
+}
+
+.menu-destinations, .menu-sejours{
+    display: none;
+}
+form:has(#devis-destination:checked) .menu-destinations{
+    display: block;
+}
+form:has(#devis-sejour:checked) .menu-sejours{
+    display: block;
+}
+
+button.bouton-envoyer{
+    justify-content: center;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 8px;
+    color: white;
+    font-size: 20px;
+    transition: background 0.3s;
+
+    background: #929292;
+    cursor: not-allowed;
+    pointer-events: none;
+}
+
+form:valid button.bouton-envoyer{
+    background: #ed1979;
+    cursor: pointer;
+    pointer-events: auto;
+}
+
+form:valid button.bouton-envoyer:active{
+    background: #33ff05;
+    color: black;
+    font-size: 0px;
+}
+
+form:valid button.bouton-envoyer:active::before{
+    content: "Envoyé ✓";
+    font-size: 20px;
+}
+
 footer{
     position: fixed;
     bottom: 0;
@@ -56,6 +256,7 @@ footer{
     display: flex;
     justify-content: space-evenly;
     align-items: center;
+    z-index: 1000;
 }
 
 footer img{
@@ -64,7 +265,10 @@ footer img{
 }
 
 
+
 @media (min-width: 768px){
+
+
     .container{
         flex-direction: row;
         flex-wrap: wrap;
@@ -96,6 +300,7 @@ footer img{
         margin: auto;
     }
 
+
     .liens-ordi{
         display: flex;
         justify-content: space-evenly;
@@ -107,6 +312,10 @@ footer img{
     .liens-ordi a{
         text-decoration: none;
         color: #f5d6a4;
+    }
+
+    main{
+        padding-top: 11vh;
     }
 
     footer{
